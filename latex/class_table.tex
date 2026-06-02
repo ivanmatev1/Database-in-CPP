@@ -1,0 +1,161 @@
+\doxysection{Table Class Reference}
+\hypertarget{class_table}{}\label{class_table}\index{Table@{Table}}
+
+
+{\ttfamily \+\#include $<$Table.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_table_affe40f0b7fbb989296b477de4f23d2e2}{Table}} ()=default
+\item 
+\doxymbox{\hyperlink{class_table_a875b5199dcecbdf2a2430856e4761d6b}{Table}} (const std::\+string \&name)
+\item 
+bool \doxymbox{\hyperlink{class_table_aa5c632e0a50d0ccf5e3faf07b461136e}{insert\+Row}} (const \doxymbox{\hyperlink{class_row}{Row}} \&new\+Row)
+\item 
+size\+\_\+t \doxymbox{\hyperlink{class_table_ad0b1d7579ff92503d57bef88adc49c5e}{update\+Rows}} (size\+\_\+t search\+Column, const std::\+string \&search\+Value, size\+\_\+t target\+Column, const std::\+string \&new\+Value)
+\item 
+size\+\_\+t \doxymbox{\hyperlink{class_table_a3eba1a2c2ecfccbfc5efbb28b128bd6b}{delete\+Rows}} (size\+\_\+t search\+Column, const std::\+string \&search\+Value)
+\item 
+void \doxymbox{\hyperlink{class_table_aa6531f07b1b9b1690ba81e6c27d7b47e}{print}} () const
+\item 
+void \doxymbox{\hyperlink{class_table_a26f986a229f1b13b1ba11a40715ba265}{print\+Paginated}} (size\+\_\+t num\+Of\+Rows) const
+\item 
+bool \doxymbox{\hyperlink{class_table_ad42ab13d5d96cdcf64fc169934ba7f16}{add\+Column}} (const std::\+string \&name, \doxymbox{\hyperlink{_cell_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}} type)
+\item 
+std::\+string \doxymbox{\hyperlink{class_table_a9b78f709a02ba6c10aa5a9250f6209b5}{get\+Name}} () const
+\item 
+void \doxymbox{\hyperlink{class_table_a2c01a5b27a9421688d1224d9aa7cd060}{set\+Name}} (const std::\+string \&name)
+\item 
+void \doxymbox{\hyperlink{class_table_a215a8388ee7f3a738d84979c7e67f90b}{describe}} () const
+\item 
+void \doxymbox{\hyperlink{class_table_ad731d50dfce19dcedc2b54ae2a28eb74}{select}} (size\+\_\+t search\+Column, const std::\+string \&search\+Value) const
+\item 
+size\+\_\+t \doxymbox{\hyperlink{class_table_a40ee64bd06559736c69cd5aca186920f}{count}} (size\+\_\+t search\+Column, const std::\+string \&search\+Value) const
+\item 
+double \doxymbox{\hyperlink{class_table_a453caa96a4577e22d086be9d1ea0fc50}{aggregate}} (size\+\_\+t search\+Column, const std::\+string \&search\+Value, size\+\_\+t target\+Column, \doxymbox{\hyperlink{_table_8hpp_adc932b0c4b29f73203782e10f1cb904a}{Aggregate\+Operations}} operation) const
+\item 
+void \doxymbox{\hyperlink{class_table_ab32ebe6462f5a4e24ad1cc43a0097a9b}{save\+To\+File}} (const std::\+string \&filename) const
+\item 
+void \doxymbox{\hyperlink{class_table_a8a1bab59aabc8ca3eecdbb97c23fa753}{load\+From\+File}} (const std::\+string \&filename)
+\item 
+void \doxymbox{\hyperlink{class_table_aa07b9ac40f809e530fe3eb9da22a0a5a}{inner\+Join\+With}} (\doxymbox{\hyperlink{class_table}{Table}} \texorpdfstring{$\ast$}{*}other\+Table, size\+\_\+t my\+Col, size\+\_\+t other\+Col) const
+\end{DoxyCompactItemize}
+
+
+\label{class_table_doc-constructors}
+\Hypertarget{class_table_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_table_affe40f0b7fbb989296b477de4f23d2e2}\index{Table@{Table}!Table@{Table}}
+\index{Table@{Table}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{Table()}{Table()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_table_affe40f0b7fbb989296b477de4f23d2e2} 
+Table::\+\+Table (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [default]}}
+
+\Hypertarget{class_table_a875b5199dcecbdf2a2430856e4761d6b}\index{Table@{Table}!Table@{Table}}
+\index{Table@{Table}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{Table()}{Table()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_table_a875b5199dcecbdf2a2430856e4761d6b} 
+Table::\+\+Table (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{name}{}\end{DoxyParamCaption})}
+
+
+
+\label{class_table_doc-func-members}
+\Hypertarget{class_table_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_table_ad42ab13d5d96cdcf64fc169934ba7f16}\index{Table@{Table}!addColumn@{addColumn}}
+\index{addColumn@{addColumn}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{addColumn()}{addColumn()}}
+{\footnotesize\ttfamily \label{class_table_ad42ab13d5d96cdcf64fc169934ba7f16} 
+bool Table::\+add\+Column (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{name}{, }\item[{\doxymbox{\hyperlink{_cell_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}}}]{type}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_table_a453caa96a4577e22d086be9d1ea0fc50}\index{Table@{Table}!aggregate@{aggregate}}
+\index{aggregate@{aggregate}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{aggregate()}{aggregate()}}
+{\footnotesize\ttfamily \label{class_table_a453caa96a4577e22d086be9d1ea0fc50} 
+double Table::\+aggregate (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{search\+Column}{, }\item[{const std::\+string \&}]{search\+Value}{, }\item[{size\+\_\+t}]{target\+Column}{, }\item[{\doxymbox{\hyperlink{_table_8hpp_adc932b0c4b29f73203782e10f1cb904a}{Aggregate\+Operations}}}]{operation}{}\end{DoxyParamCaption}) const}
+
+\Hypertarget{class_table_a40ee64bd06559736c69cd5aca186920f}\index{Table@{Table}!count@{count}}
+\index{count@{count}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{count()}{count()}}
+{\footnotesize\ttfamily \label{class_table_a40ee64bd06559736c69cd5aca186920f} 
+size\+\_\+t Table::\+count (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{search\+Column}{, }\item[{const std::\+string \&}]{search\+Value}{}\end{DoxyParamCaption}) const}
+
+\Hypertarget{class_table_a3eba1a2c2ecfccbfc5efbb28b128bd6b}\index{Table@{Table}!deleteRows@{deleteRows}}
+\index{deleteRows@{deleteRows}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{deleteRows()}{deleteRows()}}
+{\footnotesize\ttfamily \label{class_table_a3eba1a2c2ecfccbfc5efbb28b128bd6b} 
+size\+\_\+t Table::\+delete\+Rows (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{search\+Column}{, }\item[{const std::\+string \&}]{search\+Value}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_table_a215a8388ee7f3a738d84979c7e67f90b}\index{Table@{Table}!describe@{describe}}
+\index{describe@{describe}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{describe()}{describe()}}
+{\footnotesize\ttfamily \label{class_table_a215a8388ee7f3a738d84979c7e67f90b} 
+void Table::\+describe (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\Hypertarget{class_table_a9b78f709a02ba6c10aa5a9250f6209b5}\index{Table@{Table}!getName@{getName}}
+\index{getName@{getName}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{getName()}{getName()}}
+{\footnotesize\ttfamily \label{class_table_a9b78f709a02ba6c10aa5a9250f6209b5} 
+std::\+string Table::\+get\+Name (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\Hypertarget{class_table_aa07b9ac40f809e530fe3eb9da22a0a5a}\index{Table@{Table}!innerJoinWith@{innerJoinWith}}
+\index{innerJoinWith@{innerJoinWith}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{innerJoinWith()}{innerJoinWith()}}
+{\footnotesize\ttfamily \label{class_table_aa07b9ac40f809e530fe3eb9da22a0a5a} 
+void Table::\+inner\+Join\+With (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_table}{Table}} \texorpdfstring{$\ast$}{*}}]{other\+Table}{, }\item[{size\+\_\+t}]{my\+Col}{, }\item[{size\+\_\+t}]{other\+Col}{}\end{DoxyParamCaption}) const}
+
+\Hypertarget{class_table_aa5c632e0a50d0ccf5e3faf07b461136e}\index{Table@{Table}!insertRow@{insertRow}}
+\index{insertRow@{insertRow}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{insertRow()}{insertRow()}}
+{\footnotesize\ttfamily \label{class_table_aa5c632e0a50d0ccf5e3faf07b461136e} 
+bool Table::\+insert\+Row (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_row}{Row}} \&}]{new\+Row}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_table_a8a1bab59aabc8ca3eecdbb97c23fa753}\index{Table@{Table}!loadFromFile@{loadFromFile}}
+\index{loadFromFile@{loadFromFile}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{loadFromFile()}{loadFromFile()}}
+{\footnotesize\ttfamily \label{class_table_a8a1bab59aabc8ca3eecdbb97c23fa753} 
+void Table::\+load\+From\+File (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{filename}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_table_aa6531f07b1b9b1690ba81e6c27d7b47e}\index{Table@{Table}!print@{print}}
+\index{print@{print}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{print()}{print()}}
+{\footnotesize\ttfamily \label{class_table_aa6531f07b1b9b1690ba81e6c27d7b47e} 
+void Table::\+print (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\Hypertarget{class_table_a26f986a229f1b13b1ba11a40715ba265}\index{Table@{Table}!printPaginated@{printPaginated}}
+\index{printPaginated@{printPaginated}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{printPaginated()}{printPaginated()}}
+{\footnotesize\ttfamily \label{class_table_a26f986a229f1b13b1ba11a40715ba265} 
+void Table::\+print\+Paginated (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{num\+Of\+Rows}{}\end{DoxyParamCaption}) const}
+
+\Hypertarget{class_table_ab32ebe6462f5a4e24ad1cc43a0097a9b}\index{Table@{Table}!saveToFile@{saveToFile}}
+\index{saveToFile@{saveToFile}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{saveToFile()}{saveToFile()}}
+{\footnotesize\ttfamily \label{class_table_ab32ebe6462f5a4e24ad1cc43a0097a9b} 
+void Table::\+save\+To\+File (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{filename}{}\end{DoxyParamCaption}) const}
+
+\Hypertarget{class_table_ad731d50dfce19dcedc2b54ae2a28eb74}\index{Table@{Table}!select@{select}}
+\index{select@{select}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{select()}{select()}}
+{\footnotesize\ttfamily \label{class_table_ad731d50dfce19dcedc2b54ae2a28eb74} 
+void Table::\+select (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{search\+Column}{, }\item[{const std::\+string \&}]{search\+Value}{}\end{DoxyParamCaption}) const}
+
+\Hypertarget{class_table_a2c01a5b27a9421688d1224d9aa7cd060}\index{Table@{Table}!setName@{setName}}
+\index{setName@{setName}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{setName()}{setName()}}
+{\footnotesize\ttfamily \label{class_table_a2c01a5b27a9421688d1224d9aa7cd060} 
+void Table::\+set\+Name (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{name}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_table_ad0b1d7579ff92503d57bef88adc49c5e}\index{Table@{Table}!updateRows@{updateRows}}
+\index{updateRows@{updateRows}!Table@{Table}}
+\doxysubsubsection{\texorpdfstring{updateRows()}{updateRows()}}
+{\footnotesize\ttfamily \label{class_table_ad0b1d7579ff92503d57bef88adc49c5e} 
+size\+\_\+t Table::\+update\+Rows (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{search\+Column}{, }\item[{const std::\+string \&}]{search\+Value}{, }\item[{size\+\_\+t}]{target\+Column}{, }\item[{const std::\+string \&}]{new\+Value}{}\end{DoxyParamCaption})}
+
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+C:\+/\+\+Users/\+b534\+\_\+/\+\+Documents/\+\+Programing/\+cpp/\+\+Data\+Base\+Cpp/\+\+Data\+Base\+Cpp/\+\doxymbox{\hyperlink{_table_8hpp}{Table.\+hpp}}\item 
+C:\+/\+\+Users/\+b534\+\_\+/\+\+Documents/\+\+Programing/\+cpp/\+\+Data\+Base\+Cpp/\+\+Data\+Base\+Cpp/\+\doxymbox{\hyperlink{_table_8cpp}{Table.\+cpp}}\end{DoxyCompactItemize}

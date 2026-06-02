@@ -1,0 +1,2 @@
+Alumni|students_raw.txt
+Faculties|faculties_raw.txt

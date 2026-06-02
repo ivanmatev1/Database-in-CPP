@@ -1,0 +1,29 @@
+\doxysection{Row.\+hpp}
+\hypertarget{_row_8hpp_source}{}\label{_row_8hpp_source}\index{C:/Users/b534\_/Documents/Programing/cpp/DataBaseCpp/DataBaseCpp/Row.hpp@{C:/Users/b534\_/Documents/Programing/cpp/DataBaseCpp/DataBaseCpp/Row.hpp}}
+\doxymbox{\hyperlink{_row_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_cell_8hpp}{Cell.hpp}}"{}}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_row_a02c44c02a2ed68a4ab80a927f3246b70}{Row}}\ \{}
+\DoxyCodeLine{00006\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00007\ \ \ \ \ std::vector<Cell*>\ cells;}
+\DoxyCodeLine{00008\ \ \ \ \ \textcolor{keywordtype}{void}\ copyFrom(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_row_a02c44c02a2ed68a4ab80a927f3246b70}{Row}}\&\ other);}
+\DoxyCodeLine{00009\ \ \ \ \ \textcolor{keywordtype}{void}\ freeMemory();}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00012\ \ \ \ \ \doxymbox{\hyperlink{class_row_a02c44c02a2ed68a4ab80a927f3246b70}{Row}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00013\ \ \ \ \ \doxymbox{\hyperlink{class_row_a8cc0869c91dc94ee595069309ba15690}{\string~Row}}();}
+\DoxyCodeLine{00014\ \ \ \ \ \doxymbox{\hyperlink{class_row_a02c44c02a2ed68a4ab80a927f3246b70}{Row}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_row_a02c44c02a2ed68a4ab80a927f3246b70}{Row}}\&\ other);}
+\DoxyCodeLine{00015\ \ \ \ \ \doxymbox{\hyperlink{class_row_a02c44c02a2ed68a4ab80a927f3246b70}{Row}}\&\ \doxymbox{\hyperlink{class_row_a72e018bf92ce50cb299d57502443f7d6}{operator=}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_row_a02c44c02a2ed68a4ab80a927f3246b70}{Row}}\&\ other);}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_row_a9728304b6b702cd71b28f882b55e0986}{addCell}}(\doxymbox{\hyperlink{class_cell}{Cell}}*\ cell);}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \doxymbox{\hyperlink{class_row_a9618fe2e9eb5cf9ffea0f7fe60272ef4}{getSize}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_cell}{Cell}}*\ \doxymbox{\hyperlink{class_row_a285430bcfc0b833cfcc9a6eeb3654b73}{getCell}}(\textcolor{keywordtype}{size\_t}\ index)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_row_a1ad3097ff8372be97149b01395d45e04}{print}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_row_ad5eb9e61ab9bf55e55755bf545ae4483}{setCell}}(\textcolor{keywordtype}{size\_t}\ index,\ \doxymbox{\hyperlink{class_cell}{Cell}}*\ newCell);}
+\DoxyCodeLine{00022\ \ \ \ \ std::string\ \doxymbox{\hyperlink{class_row_abdc68e53cdbfd0f6f1c13c9f73bda1c9}{toString}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00023\ \};}
+
+\end{DoxyCode}

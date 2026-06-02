@@ -1,0 +1,49 @@
+\doxysection{Table.\+hpp}
+\hypertarget{_table_8hpp_source}{}\label{_table_8hpp_source}\index{C:/Users/b534\_/Documents/Programing/cpp/DataBaseCpp/DataBaseCpp/Table.hpp@{C:/Users/b534\_/Documents/Programing/cpp/DataBaseCpp/DataBaseCpp/Table.hpp}}
+\doxymbox{\hyperlink{_table_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_row_8hpp}{Row.hpp}}"{}}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{struct_column}{Column}}\ \{}
+\DoxyCodeLine{00005\ \ \ \ \ std::string\ \doxymbox{\hyperlink{struct_column_a595ac5954328e5b63465bcade99ca1a3}{name}};}
+\DoxyCodeLine{00006\ \ \ \ \ \doxymbox{\hyperlink{_cell_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{CellType}}\ \doxymbox{\hyperlink{struct_column_abb9121f2bd91d57221f3de6f089bbbf3}{type}};}
+\DoxyCodeLine{00007\ \};}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{enum\ class}\ \doxymbox{\hyperlink{_table_8hpp_adc932b0c4b29f73203782e10f1cb904a}{AggregateOperations}}\ \{}
+\DoxyCodeLine{00010\ \ \ \ \ \doxymbox{\hyperlink{_table_8hpp_adc932b0c4b29f73203782e10f1cb904aaa0ec87054b5e5b7847d0d8780a01a3d5}{Sum}},}
+\DoxyCodeLine{00011\ \ \ \ \ \doxymbox{\hyperlink{_table_8hpp_adc932b0c4b29f73203782e10f1cb904aadeb10517653c255364175796ace3553f}{Product}},}
+\DoxyCodeLine{00012\ \ \ \ \ \doxymbox{\hyperlink{_table_8hpp_adc932b0c4b29f73203782e10f1cb904aa6a061313d22e51e0f25b7cd4dc065233}{Max}},}
+\DoxyCodeLine{00013\ \ \ \ \ \doxymbox{\hyperlink{_table_8hpp_adc932b0c4b29f73203782e10f1cb904aa78d811e98514cd165dda532286610fd2}{Min}}}
+\DoxyCodeLine{00014\ \};}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_table_affe40f0b7fbb989296b477de4f23d2e2}{Table}}\ \{}
+\DoxyCodeLine{00017\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00018\ \ \ \ \ std::string\ tableName;}
+\DoxyCodeLine{00019\ \ \ \ \ std::vector<Column>\ schema;}
+\DoxyCodeLine{00020\ \ \ \ \ std::vector<Row>\ rows;}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordtype}{void}\ parseSchemaLine(\textcolor{keyword}{const}\ std::string\&\ line);}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{void}\ parseDataLine(\textcolor{keyword}{const}\ std::string\&\ line);}
+\DoxyCodeLine{00024\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00025\ \ \ \ \ \doxymbox{\hyperlink{class_table_affe40f0b7fbb989296b477de4f23d2e2}{Table}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00026\ \ \ \ \ \doxymbox{\hyperlink{class_table_affe40f0b7fbb989296b477de4f23d2e2}{Table}}(\textcolor{keyword}{const}\ std::string\&\ name);}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_table_aa5c632e0a50d0ccf5e3faf07b461136e}{insertRow}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_row}{Row}}\&\ newRow);}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \doxymbox{\hyperlink{class_table_ad0b1d7579ff92503d57bef88adc49c5e}{updateRows}}(\textcolor{keywordtype}{size\_t}\ searchColumn,\ \textcolor{keyword}{const}\ std::string\&\ searchValue,\ \textcolor{keywordtype}{size\_t}\ targetColumn,\ \textcolor{keyword}{const}\ std::string\&\ newValue);}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \doxymbox{\hyperlink{class_table_a3eba1a2c2ecfccbfc5efbb28b128bd6b}{deleteRows}}(\textcolor{keywordtype}{size\_t}\ searchColumn,\ \textcolor{keyword}{const}\ std::string\&\ searchValue);}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_table_aa6531f07b1b9b1690ba81e6c27d7b47e}{print}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_table_a26f986a229f1b13b1ba11a40715ba265}{printPaginated}}(\textcolor{keywordtype}{size\_t}\ numOfRows)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_table_ad42ab13d5d96cdcf64fc169934ba7f16}{addColumn}}(\textcolor{keyword}{const}\ std::string\&\ name,\ \doxymbox{\hyperlink{_cell_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{CellType}}\ type);}
+\DoxyCodeLine{00034\ \ \ \ \ std::string\ \doxymbox{\hyperlink{class_table_a9b78f709a02ba6c10aa5a9250f6209b5}{getName}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_table_a2c01a5b27a9421688d1224d9aa7cd060}{setName}}(\textcolor{keyword}{const}\ std::string\&\ name);}
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_table_a215a8388ee7f3a738d84979c7e67f90b}{describe}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_table_ad731d50dfce19dcedc2b54ae2a28eb74}{select}}(\textcolor{keywordtype}{size\_t}\ searchColumn,\ \textcolor{keyword}{const}\ std::string\&\ searchValue)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \doxymbox{\hyperlink{class_table_a40ee64bd06559736c69cd5aca186920f}{count}}(\textcolor{keywordtype}{size\_t}\ searchColumn,\ \textcolor{keyword}{const}\ std::string\&\ searchValue)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{double}\ \doxymbox{\hyperlink{class_table_a453caa96a4577e22d086be9d1ea0fc50}{aggregate}}(\textcolor{keywordtype}{size\_t}\ searchColumn,\ \textcolor{keyword}{const}\ std::string\&\ searchValue,\ \textcolor{keywordtype}{size\_t}\ targetColumn,\ \doxymbox{\hyperlink{_table_8hpp_adc932b0c4b29f73203782e10f1cb904a}{AggregateOperations}}\ operation)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_table_ab32ebe6462f5a4e24ad1cc43a0097a9b}{saveToFile}}(\textcolor{keyword}{const}\ std::string\&\ filename)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_table_a8a1bab59aabc8ca3eecdbb97c23fa753}{loadFromFile}}(\textcolor{keyword}{const}\ std::string\&\ filename);}
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_table_aa07b9ac40f809e530fe3eb9da22a0a5a}{innerJoinWith}}(\doxymbox{\hyperlink{class_table_affe40f0b7fbb989296b477de4f23d2e2}{Table}}*\ otherTable,\ \textcolor{keywordtype}{size\_t}\ myCol,\ \textcolor{keywordtype}{size\_t}\ otherCol)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00043\ \};}
+
+\end{DoxyCode}

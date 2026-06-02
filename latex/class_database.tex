@@ -1,0 +1,121 @@
+\doxysection{Database Class Reference}
+\hypertarget{class_database}{}\label{class_database}\index{Database@{Database}}
+
+
+{\ttfamily \+\#include $<$Database.\+hpp$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_database_a324f6d0e3e51d74ec2c727c7325738ff}{Database}} (const std::\+string \&catalogue\+File)
+\item 
+\doxymbox{\hyperlink{class_database_a84d399a2ad58d69daab9b05330e1316d}{\texorpdfstring{$\sim$}{\string~}\+Database}} ()
+\item 
+void \doxymbox{\hyperlink{class_database_a35af3a0401adba0101a3ef4b370ea9ad}{load\+Catalogue}} ()
+\item 
+void \doxymbox{\hyperlink{class_database_af0344bedcfae21bc23ebbe3948e47697}{save\+Catalogue}} () const
+\item 
+void \doxymbox{\hyperlink{class_database_a9b4bbb78ae8e02bb3b8c1641f4669726}{load\+Table}} (const std::\+string \&table\+Name)
+\item 
+\doxymbox{\hyperlink{class_table}{Table}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{class_database_a6ea667442e2702dfd6f76e52db1dcd0f}{get\+Table}} (const std::\+string \&table\+Name)
+\item 
+bool \doxymbox{\hyperlink{class_database_a670430f56df0a4b1a42014eee3934f63}{is\+Table\+In\+Catalogue}} (const std::\+string \&table\+Name) const
+\item 
+void \doxymbox{\hyperlink{class_database_af7c6f1ce1d88eb35de709683079512fa}{show\+Tables}} () const
+\item 
+void \doxymbox{\hyperlink{class_database_abab2171aea3d428303b34ffd5bbb916f}{import\+Table}} (const std::\+string \&filename)
+\item 
+void \doxymbox{\hyperlink{class_database_a25c3941ae021130469e12769dec7420d}{export\+Table}} (const std::\+string \&table\+Name, const std::\+string \&filename)
+\item 
+void \doxymbox{\hyperlink{class_database_ab4ceef5c80d9d462178bacd447ca0fab}{rename}} (const std::\+string \&old\+Name, const std::\+string \&new\+Name)
+\item 
+void \doxymbox{\hyperlink{class_database_a94b6df090dc8c8f816ce6b2f99c1acbb}{inner\+Join}} (size\+\_\+t column1, size\+\_\+t column2, const std::\+string \&table1, const std::\+string \&table2)
+\end{DoxyCompactItemize}
+
+
+\label{class_database_doc-constructors}
+\Hypertarget{class_database_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_database_a324f6d0e3e51d74ec2c727c7325738ff}\index{Database@{Database}!Database@{Database}}
+\index{Database@{Database}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{Database()}{Database()}}
+{\footnotesize\ttfamily \label{class_database_a324f6d0e3e51d74ec2c727c7325738ff} 
+Database::\+\+Database (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{catalogue\+File}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_database_a84d399a2ad58d69daab9b05330e1316d}\index{Database@{Database}!````~Database@{\texorpdfstring{$\sim$}{\string~}Database}}
+\index{````~Database@{\texorpdfstring{$\sim$}{\string~}Database}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Database()}{\string~Database()}}
+{\footnotesize\ttfamily \label{class_database_a84d399a2ad58d69daab9b05330e1316d} 
+Database::\+\texorpdfstring{$\sim$}{\string~}\+Database (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+\label{class_database_doc-func-members}
+\Hypertarget{class_database_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_database_a25c3941ae021130469e12769dec7420d}\index{Database@{Database}!exportTable@{exportTable}}
+\index{exportTable@{exportTable}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{exportTable()}{exportTable()}}
+{\footnotesize\ttfamily \label{class_database_a25c3941ae021130469e12769dec7420d} 
+void Database::\+export\+Table (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{table\+Name}{, }\item[{const std::\+string \&}]{filename}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_database_a6ea667442e2702dfd6f76e52db1dcd0f}\index{Database@{Database}!getTable@{getTable}}
+\index{getTable@{getTable}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{getTable()}{getTable()}}
+{\footnotesize\ttfamily \label{class_database_a6ea667442e2702dfd6f76e52db1dcd0f} 
+\doxymbox{\hyperlink{class_table}{Table}} \texorpdfstring{$\ast$}{*} Database::\+get\+Table (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{table\+Name}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_database_abab2171aea3d428303b34ffd5bbb916f}\index{Database@{Database}!importTable@{importTable}}
+\index{importTable@{importTable}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{importTable()}{importTable()}}
+{\footnotesize\ttfamily \label{class_database_abab2171aea3d428303b34ffd5bbb916f} 
+void Database::\+import\+Table (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{filename}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_database_a94b6df090dc8c8f816ce6b2f99c1acbb}\index{Database@{Database}!innerJoin@{innerJoin}}
+\index{innerJoin@{innerJoin}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{innerJoin()}{innerJoin()}}
+{\footnotesize\ttfamily \label{class_database_a94b6df090dc8c8f816ce6b2f99c1acbb} 
+void Database::\+inner\+Join (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{column1}{, }\item[{size\+\_\+t}]{column2}{, }\item[{const std::\+string \&}]{table1}{, }\item[{const std::\+string \&}]{table2}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_database_a670430f56df0a4b1a42014eee3934f63}\index{Database@{Database}!isTableInCatalogue@{isTableInCatalogue}}
+\index{isTableInCatalogue@{isTableInCatalogue}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{isTableInCatalogue()}{isTableInCatalogue()}}
+{\footnotesize\ttfamily \label{class_database_a670430f56df0a4b1a42014eee3934f63} 
+bool Database::\+is\+Table\+In\+Catalogue (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{table\+Name}{}\end{DoxyParamCaption}) const}
+
+\Hypertarget{class_database_a35af3a0401adba0101a3ef4b370ea9ad}\index{Database@{Database}!loadCatalogue@{loadCatalogue}}
+\index{loadCatalogue@{loadCatalogue}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{loadCatalogue()}{loadCatalogue()}}
+{\footnotesize\ttfamily \label{class_database_a35af3a0401adba0101a3ef4b370ea9ad} 
+void Database::\+load\+Catalogue (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_database_a9b4bbb78ae8e02bb3b8c1641f4669726}\index{Database@{Database}!loadTable@{loadTable}}
+\index{loadTable@{loadTable}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{loadTable()}{loadTable()}}
+{\footnotesize\ttfamily \label{class_database_a9b4bbb78ae8e02bb3b8c1641f4669726} 
+void Database::\+load\+Table (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{table\+Name}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_database_ab4ceef5c80d9d462178bacd447ca0fab}\index{Database@{Database}!rename@{rename}}
+\index{rename@{rename}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{rename()}{rename()}}
+{\footnotesize\ttfamily \label{class_database_ab4ceef5c80d9d462178bacd447ca0fab} 
+void Database::\+rename (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{old\+Name}{, }\item[{const std::\+string \&}]{new\+Name}{}\end{DoxyParamCaption})}
+
+\Hypertarget{class_database_af0344bedcfae21bc23ebbe3948e47697}\index{Database@{Database}!saveCatalogue@{saveCatalogue}}
+\index{saveCatalogue@{saveCatalogue}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{saveCatalogue()}{saveCatalogue()}}
+{\footnotesize\ttfamily \label{class_database_af0344bedcfae21bc23ebbe3948e47697} 
+void Database::\+save\+Catalogue (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\Hypertarget{class_database_af7c6f1ce1d88eb35de709683079512fa}\index{Database@{Database}!showTables@{showTables}}
+\index{showTables@{showTables}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{showTables()}{showTables()}}
+{\footnotesize\ttfamily \label{class_database_af7c6f1ce1d88eb35de709683079512fa} 
+void Database::\+show\+Tables (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+C:\+/\+\+Users/\+b534\+\_\+/\+\+Documents/\+\+Programing/\+cpp/\+\+Data\+Base\+Cpp/\+\+Data\+Base\+Cpp/\+\doxymbox{\hyperlink{_database_8hpp}{Database.\+hpp}}\item 
+C:\+/\+\+Users/\+b534\+\_\+/\+\+Documents/\+\+Programing/\+cpp/\+\+Data\+Base\+Cpp/\+\+Data\+Base\+Cpp/\+\doxymbox{\hyperlink{_database_8cpp}{Database.\+cpp}}\end{DoxyCompactItemize}

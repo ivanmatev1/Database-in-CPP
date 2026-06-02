@@ -1,0 +1,131 @@
+\doxysection{Cell Class Reference}
+\hypertarget{class_cell}{}\label{class_cell}\index{Cell@{Cell}}
+
+
+Abstract base class for all cell types.  
+
+
+
+
+{\ttfamily \+\#include $<$Cell.\+hpp$>$}
+
+Inheritance diagram for Cell:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_cell}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \doxymbox{\hyperlink{class_cell_a246d54ef2e569f97000fe94f5524e7ba}{\texorpdfstring{$\sim$}{\string~}\+Cell}} ()=default
+\item 
+virtual void \doxymbox{\hyperlink{class_cell_ae763e16ca22649908cd4225bf96aac6b}{print}} () const =0
+\begin{DoxyCompactList}\small\item\em Prints the cell content to standard output. \end{DoxyCompactList}\item 
+virtual std::\+string \doxymbox{\hyperlink{class_cell_a05d3c6939baca352c760010bccffbc55}{to\+String}} () const =0
+\item 
+virtual \doxymbox{\hyperlink{_cell_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}} \doxymbox{\hyperlink{class_cell_a6b8dd09c729d3f3d348ebfd4ec8465c0}{get\+Type}} () const =0
+\item 
+virtual \doxymbox{\hyperlink{class_cell}{Cell}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{class_cell_a1839d9e9bb71b0af01d66fd9857f60ee}{clone}} () const =0
+\item 
+virtual double \doxymbox{\hyperlink{class_cell_ac908ebd36819db661340750287a4e555}{get\+Numeric\+Value}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the cell\textquotesingle{}s numeric value. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Abstract base class for all cell types. 
+
+\label{class_cell_doc-constructors}
+\Hypertarget{class_cell_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_cell_a246d54ef2e569f97000fe94f5524e7ba}\index{Cell@{Cell}!````~Cell@{\texorpdfstring{$\sim$}{\string~}Cell}}
+\index{````~Cell@{\texorpdfstring{$\sim$}{\string~}Cell}!Cell@{Cell}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Cell()}{\string~Cell()}}
+{\footnotesize\ttfamily \label{class_cell_a246d54ef2e569f97000fe94f5524e7ba} 
+virtual Cell::\+\texorpdfstring{$\sim$}{\string~}\+Cell (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+Virtual destructor. 
+
+\label{class_cell_doc-func-members}
+\Hypertarget{class_cell_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_cell_a1839d9e9bb71b0af01d66fd9857f60ee}\index{Cell@{Cell}!clone@{clone}}
+\index{clone@{clone}!Cell@{Cell}}
+\doxysubsubsection{\texorpdfstring{clone()}{clone()}}
+{\footnotesize\ttfamily \label{class_cell_a1839d9e9bb71b0af01d66fd9857f60ee} 
+virtual \doxymbox{\hyperlink{class_cell}{Cell}} \texorpdfstring{$\ast$}{*} Cell::\+clone (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+\begin{DoxyReturn}{Returns}
+A dynamically allocated deep copy of the cell. 
+\end{DoxyReturn}
+
+
+Implemented in \doxymbox{\hyperlink{class_double_cell_aab76b5abc86f224615e40d2f6e8c85e5}{Double\+Cell}}, \doxymbox{\hyperlink{class_int_cell_a56149c727e2c49606eaba87067d4bca3}{Int\+Cell}}, \doxymbox{\hyperlink{class_null_cell_a67400f330d1ee09a830e1173681f320b}{Null\+Cell}}, and \doxymbox{\hyperlink{class_string_cell_af6f648c984428e824159db1d63dac0c0}{String\+Cell}}.
+
+\Hypertarget{class_cell_ac908ebd36819db661340750287a4e555}\index{Cell@{Cell}!getNumericValue@{getNumericValue}}
+\index{getNumericValue@{getNumericValue}!Cell@{Cell}}
+\doxysubsubsection{\texorpdfstring{getNumericValue()}{getNumericValue()}}
+{\footnotesize\ttfamily \label{class_cell_ac908ebd36819db661340750287a4e555} 
+virtual double Cell::\+get\+Numeric\+Value (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+Retrieves the cell\textquotesingle{}s numeric value. 
+
+\begin{DoxyReturn}{Returns}
+The numeric value cast to a double. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std::\+invalid\+\_\+argument} & If the cell type is not numeric. \\
+\hline
+\end{DoxyExceptions}
+
+
+Reimplemented in \doxymbox{\hyperlink{class_double_cell_afa2ec6c9b31e67a95602c234d4713962}{Double\+Cell}}, and \doxymbox{\hyperlink{class_int_cell_a67d95cfb2463c52b5274c5ec904f43ab}{Int\+Cell}}.
+
+\Hypertarget{class_cell_a6b8dd09c729d3f3d348ebfd4ec8465c0}\index{Cell@{Cell}!getType@{getType}}
+\index{getType@{getType}!Cell@{Cell}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily \label{class_cell_a6b8dd09c729d3f3d348ebfd4ec8465c0} 
+virtual \doxymbox{\hyperlink{_cell_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}} Cell::\+get\+Type (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+\begin{DoxyReturn}{Returns}
+The specific \doxylink{_cell_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type} enum value. 
+\end{DoxyReturn}
+
+
+Implemented in \doxymbox{\hyperlink{class_double_cell_a3e06c6cf515bf91808dd8b9395c006d8}{Double\+Cell}}, \doxymbox{\hyperlink{class_int_cell_ad953d06d8fe133111898bf2d466d7bf7}{Int\+Cell}}, \doxymbox{\hyperlink{class_null_cell_ae8826b45bb3e446abaaf2fefc45303ae}{Null\+Cell}}, and \doxymbox{\hyperlink{class_string_cell_a1b93e5553834abd205ba157a4b7b3e4e}{String\+Cell}}.
+
+\Hypertarget{class_cell_ae763e16ca22649908cd4225bf96aac6b}\index{Cell@{Cell}!print@{print}}
+\index{print@{print}!Cell@{Cell}}
+\doxysubsubsection{\texorpdfstring{print()}{print()}}
+{\footnotesize\ttfamily \label{class_cell_ae763e16ca22649908cd4225bf96aac6b} 
+virtual void Cell::\+print (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Prints the cell content to standard output. 
+
+
+
+Implemented in \doxymbox{\hyperlink{class_double_cell_ad8c50596e0158a83e62c61356beac5e0}{Double\+Cell}}, \doxymbox{\hyperlink{class_int_cell_a9a358ea8e037024124a0a052fc52ebed}{Int\+Cell}}, \doxymbox{\hyperlink{class_null_cell_a60e668132790f9098127bfa2db819d00}{Null\+Cell}}, and \doxymbox{\hyperlink{class_string_cell_afbcd630f8f7ffdebc43abc231f861772}{String\+Cell}}.
+
+\Hypertarget{class_cell_a05d3c6939baca352c760010bccffbc55}\index{Cell@{Cell}!toString@{toString}}
+\index{toString@{toString}!Cell@{Cell}}
+\doxysubsubsection{\texorpdfstring{toString()}{toString()}}
+{\footnotesize\ttfamily \label{class_cell_a05d3c6939baca352c760010bccffbc55} 
+virtual std::\+string Cell::\+to\+String (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+\begin{DoxyReturn}{Returns}
+A string representation of the cell\textquotesingle{}s content. 
+\end{DoxyReturn}
+
+
+Implemented in \doxymbox{\hyperlink{class_double_cell_a3abcb4e0abb971d4f9dcb7cf2e014ab0}{Double\+Cell}}, \doxymbox{\hyperlink{class_int_cell_aa24f83e69a30f89ca51de41a9729d24b}{Int\+Cell}}, \doxymbox{\hyperlink{class_null_cell_a8a823753d75177cde5a7dda27541f3d2}{Null\+Cell}}, and \doxymbox{\hyperlink{class_string_cell_a68a0a95f20c1425b0ede137079dcb6b5}{String\+Cell}}.
+
+
+
+The documentation for this class was generated from the following file:\+\begin{DoxyCompactItemize}
+\item 
+C:\+/\+\+Users/\+b534\+\_\+/\+\+Documents/\+\+Programing/\+cpp/\+\+Data\+Base\+Cpp/\+\+Data\+Base\+Cpp/\+\doxymbox{\hyperlink{_cell_8hpp}{Cell.\+hpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,38 @@
+\doxysection{Database.\+hpp}
+\hypertarget{_database_8hpp_source}{}\label{_database_8hpp_source}\index{C:/Users/b534\_/Documents/Programing/cpp/DataBaseCpp/DataBaseCpp/Database.hpp@{C:/Users/b534\_/Documents/Programing/cpp/DataBaseCpp/DataBaseCpp/Database.hpp}}
+\doxymbox{\hyperlink{_database_8hpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_table_8hpp}{Table.hpp}}"{}}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{struct_catalogue_cell}{CatalogueCell}}\ \{}
+\DoxyCodeLine{00007\ \ \ \ \ std::string\ \doxymbox{\hyperlink{struct_catalogue_cell_a85200f0ccd1c443d7b0f2127af320a7c}{tableName}};}
+\DoxyCodeLine{00008\ \ \ \ \ std::string\ \doxymbox{\hyperlink{struct_catalogue_cell_adfe909649b3c1dec2cc513aa06c6a470}{tableFile}};}
+\DoxyCodeLine{00009\ \};}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_database_a324f6d0e3e51d74ec2c727c7325738ff}{Database}}\ \{}
+\DoxyCodeLine{00012\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00013\ \ \ \ \ std::vector<Table*>\ tables;}
+\DoxyCodeLine{00014\ \ \ \ \ std::string\ catalogueFile;}
+\DoxyCodeLine{00015\ \ \ \ \ std::vector<CatalogueCell>\ catalogue;}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00018\ \ \ \ \ \doxymbox{\hyperlink{class_database_a324f6d0e3e51d74ec2c727c7325738ff}{Database}}(\textcolor{keyword}{const}\ std::string\&\ catalogueFile);}
+\DoxyCodeLine{00019\ \ \ \ \ \doxymbox{\hyperlink{class_database_a84d399a2ad58d69daab9b05330e1316d}{\string~Database}}();}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_database_a35af3a0401adba0101a3ef4b370ea9ad}{loadCatalogue}}();}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_database_af0344bedcfae21bc23ebbe3948e47697}{saveCatalogue}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_database_a9b4bbb78ae8e02bb3b8c1641f4669726}{loadTable}}(\textcolor{keyword}{const}\ std::string\&\ tableName);}
+\DoxyCodeLine{00024\ \ \ \ \ \doxymbox{\hyperlink{class_table}{Table}}*\ \doxymbox{\hyperlink{class_database_a6ea667442e2702dfd6f76e52db1dcd0f}{getTable}}(\textcolor{keyword}{const}\ std::string\&\ tableName);}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{class_database_a670430f56df0a4b1a42014eee3934f63}{isTableInCatalogue}}(\textcolor{keyword}{const}\ std::string\&\ tableName)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_database_af7c6f1ce1d88eb35de709683079512fa}{showTables}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_database_abab2171aea3d428303b34ffd5bbb916f}{importTable}}(\textcolor{keyword}{const}\ std::string\&\ filename);}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_database_a25c3941ae021130469e12769dec7420d}{exportTable}}(\textcolor{keyword}{const}\ std::string\&\ tableName,\ \textcolor{keyword}{const}\ std::string\&\ filename);}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_database_ab4ceef5c80d9d462178bacd447ca0fab}{rename}}(\textcolor{keyword}{const}\ std::string\&\ oldName,\ \textcolor{keyword}{const}\ std::string\&\ newName);}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_database_a94b6df090dc8c8f816ce6b2f99c1acbb}{innerJoin}}(\textcolor{keywordtype}{size\_t}\ column1,\ \textcolor{keywordtype}{size\_t}\ column2,\ \textcolor{keyword}{const}\ std::string\&\ table1,\ \textcolor{keyword}{const}\ std::string\&\ table2);}
+\DoxyCodeLine{00032\ \};}
+
+\end{DoxyCode}

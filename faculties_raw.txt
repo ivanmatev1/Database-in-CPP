@@ -1,0 +1,5 @@
+Faculties
+|FacID:int|FacName:string
+|101|"FMI"
+|102|"FzF"
+|103|"HF"

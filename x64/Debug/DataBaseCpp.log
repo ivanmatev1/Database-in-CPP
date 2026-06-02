@@ -1,0 +1,11 @@
+﻿  CellParser.cpp
+  Commands.cpp
+  Database.cpp
+  DatabaseTests.cpp
+  main.cpp
+  FileTest.cpp
+  Table.cpp
+  TableTests.cpp
+  Generating Code...
+C:\Users\b534_\Documents\Programing\cpp\DataBaseCpp\DataBaseCpp\Table.cpp(207,1): warning C4715: 'Table::aggregate': not all control paths return a value
+  DataBaseCpp.vcxproj -> C:\Users\b534_\Documents\Programing\cpp\DataBaseCpp\x64\Debug\DataBaseCpp.exe

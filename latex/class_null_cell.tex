@@ -1,0 +1,94 @@
+\doxysection{Null\+Cell Class Reference}
+\hypertarget{class_null_cell}{}\label{class_null_cell}\index{NullCell@{NullCell}}
+
+
+{\ttfamily \+\#include $<$Null\+Cell.\+hpp$>$}
+
+Inheritance diagram for Null\+Cell:\+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_null_cell}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{class_null_cell_a60e668132790f9098127bfa2db819d00}{print}} () const override
+\begin{DoxyCompactList}\small\item\em Prints the cell content to standard output. \end{DoxyCompactList}\item 
+std::\+string \doxymbox{\hyperlink{class_null_cell_a8a823753d75177cde5a7dda27541f3d2}{to\+String}} () const override
+\item 
+\doxymbox{\hyperlink{_cell_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}} \doxymbox{\hyperlink{class_null_cell_ae8826b45bb3e446abaaf2fefc45303ae}{get\+Type}} () const override
+\item 
+\doxymbox{\hyperlink{class_cell}{Cell}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{class_null_cell_a67400f330d1ee09a830e1173681f320b}{clone}} () const override
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{class_cell}{Cell}}}
+\begin{DoxyCompactItemize}
+\item 
+virtual \doxymbox{\hyperlink{class_cell_a246d54ef2e569f97000fe94f5524e7ba}{\texorpdfstring{$\sim$}{\string~}\+Cell}} ()=default
+\item 
+virtual double \doxymbox{\hyperlink{class_cell_ac908ebd36819db661340750287a4e555}{get\+Numeric\+Value}} () const
+\begin{DoxyCompactList}\small\item\em Retrieves the cell\textquotesingle{}s numeric value. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\label{class_null_cell_doc-func-members}
+\Hypertarget{class_null_cell_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_null_cell_a67400f330d1ee09a830e1173681f320b}\index{NullCell@{NullCell}!clone@{clone}}
+\index{clone@{clone}!NullCell@{NullCell}}
+\doxysubsubsection{\texorpdfstring{clone()}{clone()}}
+{\footnotesize\ttfamily \label{class_null_cell_a67400f330d1ee09a830e1173681f320b} 
+\doxymbox{\hyperlink{class_cell}{Cell}} \texorpdfstring{$\ast$}{*} Null\+Cell::\+clone (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+\begin{DoxyReturn}{Returns}
+A dynamically allocated deep copy of the cell. 
+\end{DoxyReturn}
+
+
+Implements \doxymbox{\hyperlink{class_cell_a1839d9e9bb71b0af01d66fd9857f60ee}{Cell}}.
+
+\Hypertarget{class_null_cell_ae8826b45bb3e446abaaf2fefc45303ae}\index{NullCell@{NullCell}!getType@{getType}}
+\index{getType@{getType}!NullCell@{NullCell}}
+\doxysubsubsection{\texorpdfstring{getType()}{getType()}}
+{\footnotesize\ttfamily \label{class_null_cell_ae8826b45bb3e446abaaf2fefc45303ae} 
+\doxymbox{\hyperlink{_cell_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type}} Null\+Cell::\+get\+Type (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+\begin{DoxyReturn}{Returns}
+The specific \doxylink{_cell_8hpp_a268ae74e98bc01a0e35f5e215580bcb4}{Cell\+Type} enum value. 
+\end{DoxyReturn}
+
+
+Implements \doxymbox{\hyperlink{class_cell_a6b8dd09c729d3f3d348ebfd4ec8465c0}{Cell}}.
+
+\Hypertarget{class_null_cell_a60e668132790f9098127bfa2db819d00}\index{NullCell@{NullCell}!print@{print}}
+\index{print@{print}!NullCell@{NullCell}}
+\doxysubsubsection{\texorpdfstring{print()}{print()}}
+{\footnotesize\ttfamily \label{class_null_cell_a60e668132790f9098127bfa2db819d00} 
+void Null\+Cell::\+print (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Prints the cell content to standard output. 
+
+
+
+Implements \doxymbox{\hyperlink{class_cell_ae763e16ca22649908cd4225bf96aac6b}{Cell}}.
+
+\Hypertarget{class_null_cell_a8a823753d75177cde5a7dda27541f3d2}\index{NullCell@{NullCell}!toString@{toString}}
+\index{toString@{toString}!NullCell@{NullCell}}
+\doxysubsubsection{\texorpdfstring{toString()}{toString()}}
+{\footnotesize\ttfamily \label{class_null_cell_a8a823753d75177cde5a7dda27541f3d2} 
+std::\+string Null\+Cell::\+to\+String (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+\begin{DoxyReturn}{Returns}
+A string representation of the cell\textquotesingle{}s content. 
+\end{DoxyReturn}
+
+
+Implements \doxymbox{\hyperlink{class_cell_a05d3c6939baca352c760010bccffbc55}{Cell}}.
+
+
+
+The documentation for this class was generated from the following files:\+\begin{DoxyCompactItemize}
+\item 
+C:\+/\+\+Users/\+b534\+\_\+/\+\+Documents/\+\+Programing/\+cpp/\+\+Data\+Base\+Cpp/\+\+Data\+Base\+Cpp/\+\doxymbox{\hyperlink{_null_cell_8hpp}{Null\+Cell.\+hpp}}\item 
+C:\+/\+\+Users/\+b534\+\_\+/\+\+Documents/\+\+Programing/\+cpp/\+\+Data\+Base\+Cpp/\+\+Data\+Base\+Cpp/\+\doxymbox{\hyperlink{_null_cell_8cpp}{Null\+Cell.\+cpp}}\end{DoxyCompactItemize}

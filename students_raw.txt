@@ -1,0 +1,5 @@
+Alumni
+|ID:int|Name:string|FacID:int
+|1|"Ivan"|101
+|2|"Maria"|102
+|3|"Peter"|NULL
